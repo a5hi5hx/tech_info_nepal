@@ -43,6 +43,7 @@
 - [Mandala IT Solutions](https://mandalaitsolutions.com/) - Mandala IT Solutions
 - [Moonlit Solutions](https://www.moonlit.solutions/) - Data Engineering, Data Analysis, Forecast Models, Data Visualization Dashboards, Survey and Market Research
 - [Yarsa Labs](https://yarsa.io/) - Yarsa Labs
+- [Nepal AI Labs](https://nepalailabs.com/) - AI automation and AI-integrated software: AI agents, custom applications and copilots for teams in Nepal and worldwide
 - [New IT Venture](https://www.newitventure.com/en/) - New it venture based in Kathmandu.
 - [Skein Softwares](https://skeinsoft.com/)
 
